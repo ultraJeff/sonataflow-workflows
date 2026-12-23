@@ -8,7 +8,6 @@ resources:
   - 01-configmap-props.yaml
   - 02-configmap-schemas.yaml
   - 02a-configmap-specs.yaml
-  # Re-enabled 2026-12-23 to test logic-operator 1.39.3 for the flowCRC hot loop
-  # (see the NOTE at the top of 03-sonataflow.yaml). Comment out again if
-  # resourceVersion keeps climbing.
-  - 03-sonataflow.yaml
+  # DISABLED 2026-11-23: SonataFlow operator hot loop (see the NOTE at the top of
+  # 03-sonataflow.yaml). Uncomment to re-enable the workflow.
+  # - 03-sonataflow.yaml
